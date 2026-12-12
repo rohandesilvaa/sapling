@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" width="1200" height="330" role="img" aria-label="Sapling: a small English and Sinhala language model trained from scratch" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>Sapling: a small English and Sinhala language model trained from scratch</title>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F3F8F4"/><stop offset="1" stop-color="#E4EFE7"/></linearGradient></defs>
+<rect x="0.5" y="0.5" width="1199" height="329" rx="14" fill="url(#g)" stroke="#D2DCD5"/>
+<g transform="translate(905 20) scale(4.6)" opacity="0.10">
+  <g transform="translate(-2.4 -1.2)">
+    <path d="M30.1 53.4 C30.4 46.2 30.9 39.6 32.4 34.6 C32.75 39.8 32.95 46.6 33.3 53.4 A1.6 1.6 0 0 1 30.1 53.4 Z" fill="#14281F"/>
+    <g transform="translate(32.4 34.6) rotate(-42)">
+      <path fill-rule="evenodd" fill="#14281F" d="M0 0 C7.6 -11.6 23.6 -12 31.5 -0.6 C23.4 9.6 8 9.4 0 0 Z M2.6 -0.55 C9.5 -1.75 17.4 -1.65 25.2 -0.62 C17.4 -0.3 9.5 0.3 2.6 0.55 A0.55 0.55 0 0 1 2.6 -0.55 Z"/>
+    </g>
+    <g transform="translate(32 36.2) rotate(-150) scale(1 -1)">
+      <path fill-rule="evenodd" fill="#14281F" d="M0 0 C5.6 -8.6 17.4 -8.9 23.2 -0.45 C17.2 7.1 5.9 6.9 0 0 Z M2.2 -0.45 C7.1 -1.35 12.8 -1.3 18.5 -0.5 C12.8 -0.25 7.1 0.25 2.2 0.45 A0.45 0.45 0 0 1 2.2 -0.45 Z"/>
+    </g>
+  </g></g>
+<g transform="translate(56 54) scale(1.55)">
+  <g transform="translate(-2.4 -1.2)">
+    <path d="M30.1 53.4 C30.4 46.2 30.9 39.6 32.4 34.6 C32.75 39.8 32.95 46.6 33.3 53.4 A1.6 1.6 0 0 1 30.1 53.4 Z" fill="#17603E"/>
+    <g transform="translate(32.4 34.6) rotate(-42)">
+      <path fill-rule="evenodd" fill="#1E7B4E" d="M0 0 C7.6 -11.6 23.6 -12 31.5 -0.6 C23.4 9.6 8 9.4 0 0 Z M2.6 -0.55 C9.5 -1.75 17.4 -1.65 25.2 -0.62 C17.4 -0.3 9.5 0.3 2.6 0.55 A0.55 0.55 0 0 1 2.6 -0.55 Z"/>
+    </g>
+    <g transform="translate(32 36.2) rotate(-150) scale(1 -1)">
+      <path fill-rule="evenodd" fill="#8FC255" d="M0 0 C5.6 -8.6 17.4 -8.9 23.2 -0.45 C17.2 7.1 5.9 6.9 0 0 Z M2.2 -0.45 C7.1 -1.35 12.8 -1.3 18.5 -0.5 C12.8 -0.25 7.1 0.25 2.2 0.45 A0.45 0.45 0 0 1 2.2 -0.45 Z"/>
+    </g>
+  </g></g>
+<text x="160.0" y="118.0" font-size="62" fill="#14281F" font-weight="700" text-anchor="start" letter-spacing="-1.5">Sapling</text>
+<text x="160.0" y="156.0" font-size="22" fill="#4E6258" font-weight="400" text-anchor="start" >A small English + Sinhala language model, trained from scratch.</text>
+<text x="160.0" y="186.0" font-size="17" fill="#4E6258" font-weight="400" text-anchor="start" font-family="'Noto Sans Sinhala', 'Iskoola Pota', 'Sinhala Sangam MN', sans-serif">ඉංග්‍රීසි සහ සිංහල භාෂා දෙකම තේරෙන, මුල සිටම පුහුණු කළ කුඩා භාෂා ආකෘතියක්.</text>
+<rect x="56" y="226" width="206" height="70" rx="10" fill="#FFFFFF" fill-opacity="0.75" stroke="#D2DCD5"/>
+<text x="74.0" y="264.0" font-size="27" fill="#1E7A4D" font-weight="700" text-anchor="start" >107M</text>
+<text x="74.0" y="284.0" font-size="13" fill="#4E6258" font-weight="400" text-anchor="start" >parameters</text>
+<rect x="276" y="226" width="206" height="70" rx="10" fill="#FFFFFF" fill-opacity="0.75" stroke="#D2DCD5"/>
+<text x="294.0" y="264.0" font-size="27" fill="#1E7A4D" font-weight="700" text-anchor="start" >2.0B</text>
+<text x="294.0" y="284.0" font-size="13" fill="#4E6258" font-weight="400" text-anchor="start" >pretraining tokens</text>
+<rect x="496" y="226" width="206" height="70" rx="10" fill="#FFFFFF" fill-opacity="0.75" stroke="#D2DCD5"/>
+<text x="514.0" y="264.0" font-size="27" fill="#1E7A4D" font-weight="700" text-anchor="start" >24k</text>
+<text x="514.0" y="284.0" font-size="13" fill="#4E6258" font-weight="400" text-anchor="start" >EN + SI vocab</text>
+<rect x="716" y="226" width="206" height="70" rx="10" fill="#FFFFFF" fill-opacity="0.75" stroke="#D2DCD5"/>
+<text x="734.0" y="264.0" font-size="27" fill="#8A55C8" font-weight="700" text-anchor="start" >10×</text>
+<text x="734.0" y="284.0" font-size="13" fill="#4E6258" font-weight="400" text-anchor="start" >Sinhala tokenizer gain</text>
+<rect x="936" y="226" width="206" height="70" rx="10" fill="#FFFFFF" fill-opacity="0.75" stroke="#D2DCD5"/>
+<text x="954.0" y="264.0" font-size="27" fill="#1E7A4D" font-weight="700" text-anchor="start" >$0</text>
+<text x="954.0" y="284.0" font-size="13" fill="#4E6258" font-weight="400" text-anchor="start" >compute: free Kaggle T4s</text>
+</svg>

@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" role="img" aria-label="Sapling-100M model architecture" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>Sapling-100M model architecture</title>
+<rect x="0.5" y="0.5" width="1199" height="679" rx="14" fill="#F9FBF9" stroke="#D2DCD5"/>
+<text x="40.0" y="48.0" font-size="20" fill="#14281F" font-weight="700" text-anchor="start" >Model architecture: Sapling-100M</text>
+<text x="40.0" y="72.0" font-size="14" fill="#4E6258" font-weight="400" text-anchor="start" >Decoder-only Transformer (Qwen3-style), 12 layers × 768 hidden, ~107M parameters.</text>
+<rect x="160.0" y="616.0" width="340" height="44" rx="10" fill="#FFFFFF" stroke="#D2DCD5"/>
+<text x="330.0" y="643.0" font-size="14" fill="#14281F" font-weight="700" text-anchor="middle" >Input text (English / සිංහල)</text>
+<path d="M330 616.0 V595.0" stroke="#A9B6AF" stroke-width="2"/>
+<path d="M325 601.0 L330 595.0 L335 601.0" fill="none" stroke="#A9B6AF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="160.0" y="548.0" width="340" height="46" rx="10" fill="#F4EFFB" stroke="#D9C9EE"/>
+<text x="330.0" y="568.0" font-size="15" fill="#8A55C8" font-weight="700" text-anchor="middle" >Sapling tokenizer</text>
+<text x="330.0" y="586.0" font-size="12" fill="#4E6258" font-weight="400" text-anchor="middle" >byte-level BPE · 24k vocab · Sinhala-aware</text>
+<path d="M330 548.0 V527.0" stroke="#A9B6AF" stroke-width="2"/>
+<path d="M325 533.0 L330 527.0 L335 533.0" fill="none" stroke="#A9B6AF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="160.0" y="480.0" width="340" height="46" rx="10" fill="#FFFFFF" stroke="#D2DCD5"/>
+<text x="330.0" y="500.0" font-size="15" fill="#14281F" font-weight="700" text-anchor="middle" >Token embedding</text>
+<text x="330.0" y="518.0" font-size="12" fill="#4E6258" font-weight="400" text-anchor="middle" >24,000 × 768 (tied with output head)</text>
+<rect x="126.0" y="173.0" width="408" height="285.0" rx="14" fill="#EEF5F0" stroke="#1E7A4D"/>
+<text x="140.0" y="195.0" font-size="13" fill="#1E7A4D" font-weight="700" text-anchor="start" >× 12 layers</text>
+<path d="M330 480.0 V440.0" stroke="#A9B6AF" stroke-width="2"/>
+<path d="M325 446.0 L330 440.0 L335 446.0" fill="none" stroke="#A9B6AF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="330" cy="442" r="3.5" fill="#2E9A63"/>
+<path d="M330 442.0 V433.0" stroke="#A9B6AF" stroke-width="2"/>
+<path d="M325 439.0 L330 433.0 L335 439.0" fill="none" stroke="#A9B6AF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="160.0" y="406.0" width="340" height="26" rx="10" fill="#FFFFFF" stroke="#D2DCD5"/>
+<text x="330.0" y="424.0" font-size="13" fill="#14281F" font-weight="700" text-anchor="middle" >RMSNorm</text>
+<path d="M330 406.0 V393.0" stroke="#A9B6AF" stroke-width="2"/>
+<path d="M325 399.0 L330 393.0 L335 399.0" fill="none" stroke="#A9B6AF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="160.0" y="342.0" width="340" height="50" rx="10" fill="#FFFFFF" stroke="#D2DCD5"/>
+<text x="330.0" y="364.0" font-size="14" fill="#14281F" font-weight="700" text-anchor="middle" >Grouped-query attention</text>
+<text x="330.0" y="382.0" font-size="12" fill="#4E6258" font-weight="400" text-anchor="middle" >8 query / 4 KV heads · QK-norm · RoPE + YaRN</text>
+<path d="M330 342.0 V335.0" stroke="#A9B6AF" stroke-width="2"/>
+<path d="M325 341.0 L330 335.0 L335 341.0" fill="none" stroke="#A9B6AF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="330" cy="325.0" r="9" fill="#F9FBF9" stroke="#2E9A63" stroke-width="1.75"/>
+<path d="M325.5 325.0 H334.5 M330 320.5 V329.5" stroke="#2E9A63" stroke-width="1.75" stroke-linecap="round"/>
+<path d="M330 316.0 V309.0" stroke="#A9B6AF" stroke-width="2"/>
+<path d="M325 315.0 L330 309.0 L335 315.0" fill="none" stroke="#A9B6AF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="160.0" y="282.0" width="340" height="26" rx="10" fill="#FFFFFF" stroke="#D2DCD5"/>
+<text x="330.0" y="300.0" font-size="13" fill="#14281F" font-weight="700" text-anchor="middle" >RMSNorm</text>
+<path d="M330 282.0 V269.0" stroke="#A9B6AF" stroke-width="2"/>
+<path d="M325 275.0 L330 269.0 L335 275.0" fill="none" stroke="#A9B6AF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="160.0" y="218.0" width="340" height="50" rx="10" fill="#FFFFFF" stroke="#D2DCD5"/>
+<text x="330.0" y="240.0" font-size="14" fill="#14281F" font-weight="700" text-anchor="middle" >SwiGLU feed-forward</text>
+<text x="330.0" y="258.0" font-size="12" fill="#4E6258" font-weight="400" text-anchor="middle" >gated MLP · 768 → 2,048 → 768</text>
+<path d="M330 218.0 V211.0" stroke="#A9B6AF" stroke-width="2"/>
+<path d="M325 217.0 L330 211.0 L335 217.0" fill="none" stroke="#A9B6AF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="330" cy="201.0" r="9" fill="#F9FBF9" stroke="#2E9A63" stroke-width="1.75"/>
+<path d="M325.5 201.0 H334.5 M330 196.5 V205.5" stroke="#2E9A63" stroke-width="1.75" stroke-linecap="round"/>
+<path d="M330 442 H518.0 V325 H339" fill="none" stroke="#2E9A63" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M321 325 H142.0 V201 H321" fill="none" stroke="#2E9A63" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="528.0" y="387.5" font-size="11.5" fill="#2E9A63" font-weight="400" text-anchor="start" >residual</text>
+<text x="132.0" y="267.0" font-size="11.5" fill="#2E9A63" font-weight="400" text-anchor="end" >residual</text>
+<path d="M330 192.0 V135.0" stroke="#A9B6AF" stroke-width="2"/>
+<path d="M325 141.0 L330 135.0 L335 141.0" fill="none" stroke="#A9B6AF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="160.0" y="94.0" width="340" height="40" rx="10" fill="#FFFFFF" stroke="#D2DCD5"/>
+<text x="330.0" y="119.0" font-size="13" fill="#14281F" font-weight="700" text-anchor="middle" >RMSNorm → LM head → next token</text>
+<rect x="640" y="104" width="520" height="420" rx="12" fill="#FFFFFF" stroke="#D2DCD5"/>
+<text x="662.0" y="142.0" font-size="13.5" fill="#4E6258" font-weight="400" text-anchor="start" >Parameters</text>
+<text x="830.0" y="142.0" font-size="13.5" fill="#14281F" font-weight="600" text-anchor="start" >~107M</text>
+<path d="M658 157 H1142" stroke="#E3EAE5"/>
+<text x="662.0" y="182.0" font-size="13.5" fill="#4E6258" font-weight="400" text-anchor="start" >Layers × hidden</text>
+<text x="830.0" y="182.0" font-size="13.5" fill="#14281F" font-weight="600" text-anchor="start" >12 × 768</text>
+<path d="M658 197 H1142" stroke="#E3EAE5"/>
+<text x="662.0" y="222.0" font-size="13.5" fill="#4E6258" font-weight="400" text-anchor="start" >Attention</text>
+<text x="830.0" y="222.0" font-size="13.5" fill="#14281F" font-weight="600" text-anchor="start" >GQA, 8 Q / 4 KV heads, QK-norm</text>
+<path d="M658 237 H1142" stroke="#E3EAE5"/>
+<text x="662.0" y="262.0" font-size="13.5" fill="#4E6258" font-weight="400" text-anchor="start" >Position</text>
+<text x="830.0" y="262.0" font-size="13.5" fill="#14281F" font-weight="600" text-anchor="start" >RoPE (θ = 1e6) with YaRN scaling</text>
+<path d="M658 277 H1142" stroke="#E3EAE5"/>
+<text x="662.0" y="302.0" font-size="13.5" fill="#4E6258" font-weight="400" text-anchor="start" >Feed-forward</text>
+<text x="830.0" y="302.0" font-size="13.5" fill="#14281F" font-weight="600" text-anchor="start" >SwiGLU</text>
+<path d="M658 317 H1142" stroke="#E3EAE5"/>
+<text x="662.0" y="342.0" font-size="13.5" fill="#4E6258" font-weight="400" text-anchor="start" >Norm</text>
+<text x="830.0" y="342.0" font-size="13.5" fill="#14281F" font-weight="600" text-anchor="start" >RMSNorm, pre-norm</text>
+<path d="M658 357 H1142" stroke="#E3EAE5"/>
+<text x="662.0" y="382.0" font-size="13.5" fill="#4E6258" font-weight="400" text-anchor="start" >Vocab</text>
+<text x="830.0" y="382.0" font-size="13.5" fill="#14281F" font-weight="600" text-anchor="start" >24,000 (≈40% contain Sinhala)</text>
+<path d="M658 397 H1142" stroke="#E3EAE5"/>
+<text x="662.0" y="422.0" font-size="13.5" fill="#4E6258" font-weight="400" text-anchor="start" >Context</text>
+<text x="830.0" y="422.0" font-size="13.5" fill="#14281F" font-weight="600" text-anchor="start" >512 tokens in pretraining</text>
+<path d="M658 437 H1142" stroke="#E3EAE5"/>
+<text x="662.0" y="462.0" font-size="13.5" fill="#4E6258" font-weight="400" text-anchor="start" >Embeddings</text>
+<text x="830.0" y="462.0" font-size="13.5" fill="#14281F" font-weight="600" text-anchor="start" >Input / output weights tied</text>
+<path d="M658 477 H1142" stroke="#E3EAE5"/>
+<text x="662.0" y="502.0" font-size="13.5" fill="#4E6258" font-weight="400" text-anchor="start" >Also in trainer/</text>
+<text x="830.0" y="502.0" font-size="13.5" fill="#14281F" font-weight="600" text-anchor="start" >LoRA, DPO, GRPO, PPO, distillation</text>
+<text x="640.0" y="562.0" font-size="13" fill="#4E6258" font-weight="400" text-anchor="start" >Planned growth: Sapling-300M (1024 × 20) → Sapling-1B (1792 × 28),</text>
+<text x="640.0" y="582.0" font-size="13" fill="#4E6258" font-weight="400" text-anchor="start" >sharing the same tokenizer and training pipeline.</text>
+</svg>

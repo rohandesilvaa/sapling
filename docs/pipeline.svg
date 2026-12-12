@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Sapling training pipeline" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>Sapling training pipeline</title>
+<rect x="0.5" y="0.5" width="1199" height="299" rx="14" fill="#F9FBF9" stroke="#D2DCD5"/>
+<text x="40.0" y="48.0" font-size="20" fill="#14281F" font-weight="700" text-anchor="start" >Training pipeline</text>
+<text x="40.0" y="72.0" font-size="14" fill="#4E6258" font-weight="400" text-anchor="start" >Everything from raw text to a chat model runs on free Kaggle GPUs (2× Tesla T4).</text>
+<rect x="35.0" y="104" width="170" height="150" rx="12" fill="#FFFFFF" stroke="#D2DCD5"/>
+<rect x="35.0" y="104" width="170" height="5" rx="2.5" fill="#1E7A4D"/>
+<circle cx="61.0" cy="138" r="13" fill="#1E7A4D"/>
+<text x="61.0" y="143.0" font-size="13" fill="#FFFFFF" font-weight="700" text-anchor="middle" >1</text>
+<text x="83.0" y="144.0" font-size="17" fill="#14281F" font-weight="700" text-anchor="start" >Data</text>
+<text x="51.0" y="180.0" font-size="12.5" fill="#4E6258" font-weight="400" text-anchor="start" >FineWeb-Edu</text>
+<text x="51.0" y="202.0" font-size="12.5" fill="#4E6258" font-weight="400" text-anchor="start" >Cosmopedia v2</text>
+<text x="51.0" y="224.0" font-size="12.5" fill="#4E6258" font-weight="400" text-anchor="start" >FineWeb-2 + Sinhala-1.5B</text>
+<path d="M208.0 179.0 h14" stroke="#A9B6AF" stroke-width="2" stroke-linecap="round"/>
+<path d="M219.0 175.0 l5 4 l-5 4" fill="none" stroke="#A9B6AF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="227.0" y="104" width="170" height="150" rx="12" fill="#FFFFFF" stroke="#D2DCD5"/>
+<rect x="227.0" y="104" width="170" height="5" rx="2.5" fill="#8A55C8"/>
+<circle cx="253.0" cy="138" r="13" fill="#8A55C8"/>
+<text x="253.0" y="143.0" font-size="13" fill="#FFFFFF" font-weight="700" text-anchor="middle" >2</text>
+<text x="275.0" y="144.0" font-size="17" fill="#14281F" font-weight="700" text-anchor="start" >Tokenizer</text>
+<text x="243.0" y="180.0" font-size="12.5" fill="#4E6258" font-weight="400" text-anchor="start" >Byte-level BPE, 24k</text>
+<text x="243.0" y="202.0" font-size="12.5" fill="#4E6258" font-weight="400" text-anchor="start" >Sinhala-aware split</text>
+<text x="243.0" y="224.0" font-size="12.5" fill="#4E6258" font-weight="400" text-anchor="start" >+ ZWJ normalizer</text>
+<path d="M400.0 179.0 h14" stroke="#A9B6AF" stroke-width="2" stroke-linecap="round"/>
+<path d="M411.0 175.0 l5 4 l-5 4" fill="none" stroke="#A9B6AF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="419.0" y="104" width="170" height="150" rx="12" fill="#FFFFFF" stroke="#D2DCD5"/>
+<rect x="419.0" y="104" width="170" height="5" rx="2.5" fill="#1E7A4D"/>
+<circle cx="445.0" cy="138" r="13" fill="#1E7A4D"/>
+<text x="445.0" y="143.0" font-size="13" fill="#FFFFFF" font-weight="700" text-anchor="middle" >3</text>
+<text x="467.0" y="144.0" font-size="17" fill="#14281F" font-weight="700" text-anchor="start" >Pretrain</text>
+<text x="435.0" y="180.0" font-size="12.5" fill="#4E6258" font-weight="400" text-anchor="start" >2.0B tokens</text>
+<text x="435.0" y="202.0" font-size="12.5" fill="#4E6258" font-weight="400" text-anchor="start" >EN 65% · SI 35%</text>
+<text x="435.0" y="224.0" font-size="12.5" fill="#4E6258" font-weight="400" text-anchor="start" >3 sessions, ~24k tok/s</text>
+<path d="M592.0 179.0 h14" stroke="#A9B6AF" stroke-width="2" stroke-linecap="round"/>
+<path d="M603.0 175.0 l5 4 l-5 4" fill="none" stroke="#A9B6AF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="611.0" y="104" width="170" height="150" rx="12" fill="#FFFFFF" stroke="#D2DCD5"/>
+<rect x="611.0" y="104" width="170" height="5" rx="2.5" fill="#1E7A4D"/>
+<circle cx="637.0" cy="138" r="13" fill="#1E7A4D"/>
+<text x="637.0" y="143.0" font-size="13" fill="#FFFFFF" font-weight="700" text-anchor="middle" >4</text>
+<text x="659.0" y="144.0" font-size="17" fill="#14281F" font-weight="700" text-anchor="start" >Chat SFT</text>
+<text x="627.0" y="180.0" font-size="12.5" fill="#4E6258" font-weight="400" text-anchor="start" >~166k EN + SI chats</text>
+<text x="627.0" y="202.0" font-size="12.5" fill="#4E6258" font-weight="400" text-anchor="start" >1.9 h on 2× T4</text>
+<text x="627.0" y="224.0" font-size="12.5" fill="#4E6258" font-weight="400" text-anchor="start" >answer loss 3.28 → 1.88</text>
+<path d="M784.0 179.0 h14" stroke="#A9B6AF" stroke-width="2" stroke-linecap="round"/>
+<path d="M795.0 175.0 l5 4 l-5 4" fill="none" stroke="#A9B6AF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="803.0" y="104" width="170" height="150" rx="12" fill="#FFFFFF" stroke="#D2DCD5"/>
+<rect x="803.0" y="104" width="170" height="5" rx="2.5" fill="#1E7A4D"/>
+<circle cx="829.0" cy="138" r="13" fill="#1E7A4D"/>
+<text x="829.0" y="143.0" font-size="13" fill="#FFFFFF" font-weight="700" text-anchor="middle" >5</text>
+<text x="851.0" y="144.0" font-size="17" fill="#14281F" font-weight="700" text-anchor="start" >Evaluate</text>
+<text x="819.0" y="180.0" font-size="12.5" fill="#4E6258" font-weight="400" text-anchor="start" >186 probes × 5 answers</text>
+<text x="819.0" y="202.0" font-size="12.5" fill="#4E6258" font-weight="400" text-anchor="start" >v1 → v2 → v3</text>
+<text x="819.0" y="224.0" font-size="12.5" fill="#4E6258" font-weight="400" text-anchor="start" >honest error report</text>
+<path d="M976.0 179.0 h14" stroke="#A9B6AF" stroke-width="2" stroke-linecap="round"/>
+<path d="M987.0 175.0 l5 4 l-5 4" fill="none" stroke="#A9B6AF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="995.0" y="104" width="170" height="150" rx="12" fill="#FFFFFF" stroke="#D2DCD5"/>
+<rect x="995.0" y="104" width="170" height="5" rx="2.5" fill="#1E7A4D"/>
+<circle cx="1021.0" cy="138" r="13" fill="#1E7A4D"/>
+<text x="1021.0" y="143.0" font-size="13" fill="#FFFFFF" font-weight="700" text-anchor="middle" >6</text>
+<text x="1043.0" y="144.0" font-size="17" fill="#14281F" font-weight="700" text-anchor="start" >Serve</text>
+<text x="1011.0" y="180.0" font-size="12.5" fill="#4E6258" font-weight="400" text-anchor="start" >Local web chat UI</text>
+<text x="1011.0" y="202.0" font-size="12.5" fill="#4E6258" font-weight="400" text-anchor="start" >OpenAI-style API</text>
+<text x="1011.0" y="224.0" font-size="12.5" fill="#4E6258" font-weight="400" text-anchor="start" >CPU / MPS / CUDA</text>
+<text x="600.0" y="284.0" font-size="12.5" fill="#4E6258" font-weight="400" text-anchor="middle" >Purple marks the Sinhala-specific work; green is the standard LLM pipeline.</text>
+</svg>
