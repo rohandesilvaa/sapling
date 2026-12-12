@@ -1,0 +1,38 @@
+[
+  {
+    "time": "2026-12-04 07:44",
+    "tokens_seen": 934805504,
+    "en_val_loss": 3.3391,
+    "si_val_loss": 3.8377,
+    "samples": {
+      "The water cycle is": "The water cycle is a process of the loss of water from rivers and streams, a process that the water is taken off the surface of the ground or in groundwater.\nFresh water is produced from the groundwater and is stored in lakes, rivers, and oceans. The water flows through streams and lakes, and flows along",
+      "Sri Lanka is an island": "Sri Lanka is an island with a lot of wildlife and the most threatened animal, including the endangered Tiger.\nSri Lanka’s largest animal, the Tiger, is a large elephant that has a length of about 2,300 meters, which is about 3.7 metres (6.2 feet) long",
+      "ශ්‍රී ලංකාව": "ශ්‍රී ලංකාව ඇතුළු රටවල් කිහිපයකට ශ්රී ලංකාව විසින් පනවා ඇති සීමාවන් ඉවත් කර ගැනීමට කටයුතු කර ඇති බව වාර්තා වේ.\nමේ අතර, ශ්රී ලංකාව හා ඉන්දියාව අතර ද්විපාර්ශික සබඳතා තර කර ගැනීමට සහ අන්යෝන්ය සහයෝගීතාව වර්ධනය කර ගැනීමට ශ්රී ලංකාව විසින් ගනු ලැබූ පියවර සම්බන්ධයෙන් දෙරට අතර තවදුරටත් සාකච්ඡා පැවැත්වීමට නියමිතව තිබේ",
+      "අධ්‍යාපනය යනු": "අධ්‍යාපනය යනු යාපනය අර්ධද්වීපයේ පිහිටි යාපනය අර්ධද්වීපයේ පිහිටි දෙමළ ජනයා ජීවත්වීම සඳහා යාපනය අර්ධද්වීපයේ පිහිටි දෙමළ ජනයා ජීවත්වීම සඳහාම වෙන් වූ ප්රදේශයකි. යාපනය අර්ධද්වීපයේ පිහිටි යාපනය අර්ධද්වීපයෙහි දෙමළ ජනයා වාසය කිරීම සඳහා දෙමළ ජනයා ජීවත්වීම සඳහාම වෙන් වූ ප්රදේශයක් ලෙස හඳුනාගෙන තිබේ.\n"
+    }
+  },
+  {
+    "time": "2026-12-04 20:00",
+    "tokens_seen": 1893466112,
+    "en_val_loss": 3.1785,
+    "si_val_loss": 3.6537,
+    "samples": {
+      "The water cycle is": "The water cycle is a process which takes place in the oceans. This process is called photosynthesis. The photosynthesis process is the process that plants use to convert carbon dioxide (CO2) into glucose. This process helps in the formation of red blood cells and the production of red blood cells. The oxygen is",
+      "Sri Lanka is an island": "Sri Lanka is an island with a lot of wildlife and the most famous of all the animals in the world.\nSri Lanka is a large land mass on the Indian Ocean, about 2,100 miles long. The Sinhalese language is spoken in the country. The Sinhalese language has many varieties of",
+      "ශ්‍රී ලංකාව": "ශ්‍රී ලංකාවාසී සිංහල දෙමළ මුස්ලිම් භේදයකින් තොරව සැමට සෙත් පතා ආගමික වතාවත් වල යෙදෙන ආකාරය ගැන, ඒ සඳහා සුදුසුම කාලය මෙයයි.\nසමුද්රාසාන, සුමිත්, චමත්, චමින්ද යන මුස්ලිම් බැතිමතුන්ගෙන් ද, හින්දු බැතිමතුන්ගෙන් ද, හින්දු බැතිමතුන්ගෙන් ද",
+      "අධ්‍යාපනය යනු": "අධ්‍යාපනය යනු ගාලු මුවදොර පිහිටි භූමියෙහි නැගෙනහිරට වන්නට පිහිටි අක්කර 1,410 ක් වූ කුඩා ගම්මානයක් වන අතර එහි ජීවත් වූ වැසියෝ තමන්ගේ දෛනික අවශ්යතා සපුරාගැනීම සඳහා අක්කර 1,410 ක් පමණ වන ඉඩම් ලබා ගනිති.\nමේ සඳහා වසර 10 ක කාලයක් පුරා අක්කර 1,4"
+    }
+  },
+  {
+    "time": "2026-12-04 23:56",
+    "tokens_seen": 2001174528,
+    "en_val_loss": 3.1755,
+    "si_val_loss": 3.6484,
+    "samples": {
+      "The water cycle is": "The water cycle is a process of the earth’s oceans, and is a complex process that includes many changes in the Earth’s environment, and changes in the climate of the Earth.\nAs a result, the water cycle is a process of the earth’s oceans, and is a complex process that includes many",
+      "Sri Lanka is an island": "Sri Lanka is an island with a tropical climate that can be divided into three major regions:\nSri Lanka is the third largest island, with the capital of Gujarat.\nSri Lanka is one of the three major islands, with the capital of Gujarat and the capital of the state of Gu",
+      "ශ්‍රී ලංකාව": "ශ්‍රී ලංකාවාසීන්ට බුදු දහම හා ධර්මය අතර තිබෙන සම්බන්ධය කොතරම් ද?\nඉතිහාසය පුරා ලංකාව, ඉන්දියාව, ඉන්දුනීසියාව, තායිලන්තය, ප්රංශය, ඉන්දියාව, ඉන්දුනීසියාව, ඉන්දියාව, ශ්රී ලංකාව යන රටවල්, අප රට තුළත් අප රට තුළත් බුදු දහම සහ බුදු දහම අතරත්",
+      "අධ්‍යාපනය යනු": "අධ්‍යාපනය යනු ගාලු මුවදොර පිහිටි හමුදා කදවුරු සංකීර්ණයයි.\nයුද්ධය නිමවීමෙන් පසු යුද හමුදාව විසින් යාපනය අර්ධද්වීපය වටා පිහිටි ප්රදේශය කේන්ද්ර කරගනිමින් සිදු කරන ලද මෙහෙයුමක දී යුද හමුදා කදවුරු තුළ සිට ආරක්ෂක අංශ විසින් අත් අඩංගුවට ගෙන ඇති අතර එහිදී යුද හමුදාව විසින් අත් අඩංගුවට ගෙන ඇති"
+    }
+  }
+]

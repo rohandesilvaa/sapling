@@ -1,0 +1,13 @@
+{
+  "name": "Sapling AI",
+  "short_name": "Sapling",
+  "description": "Chat with Sapling, a small English and Sinhala language model trained from scratch in Sri Lanka.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0F2A1F",
+  "theme_color": "#0F2A1F",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sapling AI · Logo</title>
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&family=Noto+Sans+Sinhala:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body { overflow-y: auto; height: auto; }
+    .sheet { max-width: 1080px; margin: 0 auto; padding: 48px 28px 80px; }
+    .sheet-top { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin-bottom: 36px; }
+    .sheet-top h1 { margin: 0; font-size: 15px; font-weight: 600; color: var(--ink-2); }
+    .sheet-top a { font-size: 14px; color: var(--accent); }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1.35fr 1fr;
+      gap: 16px;
+    }
+    .panel {
+      position: relative;
+      display: grid;
+      place-items: center;
+      min-height: 420px;
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      background: var(--surface);
+    }
+    .panel-label { position: absolute; left: 20px; bottom: 16px; font-size: 13px; color: var(--ink-3); }
+    .hero-mark { width: 300px; height: 300px; }
+    .icon-panel { background: var(--surface-2); }
+    .hero-icon { width: 220px; height: 220px; border-radius: 50px; box-shadow: 0 30px 60px -24px rgba(15, 42, 31, .55); }
+
+    .lockups { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 16px; }
+    .lockup-panel { min-height: 240px; }
+    .on-dark {
+      --mark-stem: #3FAE76; --mark-leaf: #4CC086; --mark-shoot: #C6E585;
+      background: linear-gradient(180deg, #1D4A36, #0F2A1F);
+      border-color: transparent;
+      color: #E2ECE6;
+    }
+    .on-dark .panel-label { color: #8FB4A2; }
+    .lockup { display: flex; align-items: center; gap: 18px; }
+    .lockup svg.mark { width: 116px; height: 116px; margin-right: -6px; }
+    .lockup .word {
+      font-size: 76px;
+      font-weight: 650;
+      font-variation-settings: "opsz" 96;
+      letter-spacing: -0.035em;
+      line-height: 1;
+    }
+    .lockup .word .brand-ai { margin-left: 10px; font-weight: 400; letter-spacing: -0.02em; }
+    .on-dark .lockup .word .brand-ai { color: #8FB4A2; }
+    .lockup .si { display: block; margin-top: 10px; font-family: "Noto Sans Sinhala", var(--font-text); font-size: 20px; font-weight: 500; letter-spacing: 0; color: var(--ink-2); }
+    .on-dark .lockup .si { color: #A2C2B2; }
+
+    .row { display: grid; grid-template-columns: 1.35fr 1fr; gap: 16px; margin-top: 16px; }
+    .sizes { display: flex; align-items: flex-end; justify-content: center; gap: 28px; min-height: 220px; }
+    .sizes figure { margin: 0; display: flex; flex-direction: column; align-items: center; gap: 10px; font-size: 12px; color: var(--ink-3); font-variant-numeric: tabular-nums; }
+    .sizes img { display: block; }
+    .swatches { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; width: 100%; padding: 28px 22px 44px; align-self: stretch; }
+    .swatch { display: flex; flex-direction: column; justify-content: flex-end; min-height: 110px; padding: 12px; border-radius: 14px; font-size: 13px; font-weight: 550; }
+    .swatch span { font-weight: 400; opacity: .8; font-variant-numeric: tabular-nums; }
+
+    .story { max-width: 62ch; margin: 44px 0 0; font-size: 18px; line-height: 1.55; color: var(--ink-2); }
+    .story strong { color: var(--ink); font-weight: 600; }
+    .files { margin-top: 20px; font-size: 14px; color: var(--ink-3); }
+    .files a { color: var(--accent); margin-right: 14px; }
+
+    @media (max-width: 820px) {
+      .hero, .lockups, .row { grid-template-columns: 1fr; }
+      .lockup .word { font-size: 52px; }
+      .lockup svg.mark { width: 64px; height: 64px; }
+    }
+  </style>
+</head>
+<body>
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="sapling-mark" viewBox="0 0 64 64">
+      <g transform="translate(-2.4 -1.2)">
+        <path style="fill:var(--mark-stem)" d="M30.1 53.4 C30.4 46.2 30.9 39.6 32.4 34.6 C32.75 39.8 32.95 46.6 33.3 53.4 A1.6 1.6 0 0 1 30.1 53.4 Z"/>
+        <path style="fill:var(--mark-leaf)" fill-rule="evenodd" transform="translate(32.4 34.6) rotate(-42)" d="M0 0 C7.6 -11.6 23.6 -12 31.5 -0.6 C23.4 9.6 8 9.4 0 0 Z M2.6 -0.55 C9.5 -1.75 17.4 -1.65 25.2 -0.62 C17.4 -0.3 9.5 0.3 2.6 0.55 A0.55 0.55 0 0 1 2.6 -0.55 Z"/>
+        <path style="fill:var(--mark-shoot)" fill-rule="evenodd" transform="translate(32 36.2) rotate(-150) scale(1 -1)" d="M0 0 C5.6 -8.6 17.4 -8.9 23.2 -0.45 C17.2 7.1 5.9 6.9 0 0 Z M2.2 -0.45 C7.1 -1.35 12.8 -1.3 18.5 -0.5 C12.8 -0.25 7.1 0.25 2.2 0.45 A0.45 0.45 0 0 1 2.2 -0.45 Z"/>
+      </g>
+    </symbol>
+    <symbol id="sapling-tittle" viewBox="0 0 24 24">
+      <path style="fill:var(--mark-shoot)" fill-rule="evenodd" transform="translate(3 19.5) rotate(-45)" d="M0 0 C4.6 -7 14.2 -7.2 19 -0.4 C14.1 5.8 4.8 5.6 0 0 Z M2 -0.4 C6 -1.15 10.6 -1.1 15.2 -0.42 C10.6 -0.2 6 0.2 2 0.4 A0.4 0.4 0 0 1 2 -0.4 Z"/>
+    </symbol>
+  </svg>
+
+  <main class="sheet">
+    <header class="sheet-top">
+      <h1>Sapling AI logo</h1>
+      <a href="./">Open the chat</a>
+    </header>
+
+    <section class="hero">
+      <div class="panel">
+        <svg class="hero-mark" role="img" aria-label="Sapling AI mark"><use href="#sapling-mark"/></svg>
+        <span class="panel-label">Mark</span>
+      </div>
+      <div class="panel icon-panel">
+        <img class="hero-icon" src="app-icon.svg" alt="Sapling AI app icon">
+        <span class="panel-label">App icon</span>
+      </div>
+    </section>
+
+    <section class="lockups">
+      <div class="panel lockup-panel">
+        <div class="lockup">
+          <svg class="mark" aria-hidden="true"><use href="#sapling-mark"/></svg>
+          <span class="word" aria-label="Sapling AI">Sapl<span class="tittle-i">ı<svg class="tittle"><use href="#sapling-tittle"/></svg></span>ng<span class="brand-ai">AI</span>
+            <span class="si" lang="si">සැප්ලිං AI</span></span>
+        </div>
+        <span class="panel-label">Logo on light</span>
+      </div>
+      <div class="panel lockup-panel on-dark">
+        <div class="lockup">
+          <svg class="mark" aria-hidden="true"><use href="#sapling-mark"/></svg>
+          <span class="word" aria-label="Sapling AI">Sapl<span class="tittle-i">ı<svg class="tittle"><use href="#sapling-tittle"/></svg></span>ng<span class="brand-ai">AI</span>
+            <span class="si" lang="si">සැප්ලිං AI</span></span>
+        </div>
+        <span class="panel-label">Logo on dark</span>
+      </div>
+    </section>
+
+    <section class="row">
+      <div class="panel">
+        <div class="sizes">
+          <figure><img src="app-icon.svg" width="16" height="16" alt=""><figcaption>16</figcaption></figure>
+          <figure><img src="app-icon.svg" width="24" height="24" alt=""><figcaption>24</figcaption></figure>
+          <figure><img src="app-icon.svg" width="32" height="32" alt=""><figcaption>32</figcaption></figure>
+          <figure><img src="app-icon.svg" width="48" height="48" alt=""><figcaption>48</figcaption></figure>
+          <figure><img src="app-icon.svg" width="72" height="72" alt=""><figcaption>72</figcaption></figure>
+          <figure><img src="app-icon.svg" width="120" height="120" alt=""><figcaption>120</figcaption></figure>
+        </div>
+        <span class="panel-label">Small sizes</span>
+      </div>
+      <div class="panel">
+        <div class="swatches">
+          <div class="swatch" style="background:#1E7B4E;color:#fff">Emerald<span>#1E7B4E</span></div>
+          <div class="swatch" style="background:#8FC255;color:#14281F">New leaf<span>#8FC255</span></div>
+          <div class="swatch" style="background:#0F2A1F;color:#E2ECE6">Forest<span>#0F2A1F</span></div>
+        </div>
+        <span class="panel-label">Colours</span>
+      </div>
+    </section>
+
+    <p class="story"><strong>One stem, two leaves.</strong> English and Sinhala grow from the same roots, and the stem carries on as a fine vein through each leaf. The dot on the i is a new leaf, because Sapling is still growing.</p>
+    <p class="files">Files: <a href="logo-mark.svg">logo-mark.svg</a><a href="app-icon.svg">app-icon.svg</a></p>
+  </main>
+</body>
+</html>

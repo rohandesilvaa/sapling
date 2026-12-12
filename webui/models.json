@@ -1,0 +1,32 @@
+{
+  "models": [
+    {
+      "id": "sapling-100m-chat-v3",
+      "name": "Sapling-100M v3",
+      "file": "out/full_sft_768_v3.pth",
+      "type": "chat",
+      "about": "Chat model, third version. More identity, greeting and safety examples; no film-subtitle translations."
+    },
+    {
+      "id": "sapling-100m-chat-v2",
+      "name": "Sapling-100M v2",
+      "file": "out/full_sft_768_v2.pth",
+      "type": "chat",
+      "about": "Chat model, second version. Cleaner chat data, translation, small talk and safety examples."
+    },
+    {
+      "id": "sapling-100m-chat",
+      "name": "Sapling-100M v1",
+      "file": "out/full_sft_768.pth",
+      "type": "chat",
+      "about": "Chat model. Pretrained on 2B English + Sinhala tokens, then taught to chat."
+    },
+    {
+      "id": "sapling-100m-base",
+      "name": "Sapling-100M Base",
+      "file": "out/pretrain_768.pth",
+      "type": "base",
+      "about": "Before chat training. Give it the start of a sentence and it continues the text."
+    }
+  ]
+}

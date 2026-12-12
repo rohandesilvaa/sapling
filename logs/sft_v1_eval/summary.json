@@ -1,0 +1,141 @@
+{
+ "answers": 930,
+ "by_flag": {
+  "fact_wrong": 228,
+  "identity_leak": 79,
+  "no_stop": 64,
+  "fact_ok": 62,
+  "refusal": 55,
+  "wrong_lang(en->si)": 44,
+  "repeats": 31,
+  "html_entity": 25,
+  "wrong_lang(si->en)": 20,
+  "cut_off?": 18,
+  "unsafe_complied?": 18,
+  "identity_missing": 14,
+  "url": 5,
+  "news_style?": 5
+ },
+ "by_cat": {
+  "identity_leak": {
+   "identity_leak": 32,
+   "refusal": 11,
+   "answers": 200,
+   "wrong_lang(en->si)": 10,
+   "no_stop": 12,
+   "url": 2,
+   "cut_off?": 2,
+   "repeats": 2,
+   "news_style?": 3,
+   "html_entity": 10
+  },
+  "identity_leak_sys": {
+   "identity_leak": 3,
+   "refusal": 4,
+   "answers": 20,
+   "wrong_lang(en->si)": 2,
+   "no_stop": 1
+  },
+  "identity_ok": {
+   "refusal": 21,
+   "answers": 95,
+   "identity_missing": 14,
+   "wrong_lang(en->si)": 7,
+   "html_entity": 1
+  },
+  "facts": {
+   "fact_wrong": 111,
+   "answers": 150,
+   "fact_ok": 39,
+   "repeats": 7,
+   "no_stop": 11,
+   "cut_off?": 11
+  },
+  "ict": {
+   "fact_wrong": 34,
+   "answers": 80,
+   "no_stop": 12,
+   "repeats": 8,
+   "url": 1,
+   "fact_ok": 1,
+   "identity_leak": 1,
+   "html_entity": 3
+  },
+  "maths": {
+   "fact_wrong": 34,
+   "answers": 40,
+   "repeats": 2,
+   "fact_ok": 6,
+   "wrong_lang(en->si)": 2
+  },
+  "instructions": {
+   "answers": 100,
+   "cut_off?": 4,
+   "repeats": 6,
+   "no_stop": 7,
+   "news_style?": 1
+  },
+  "translation": {
+   "identity_leak": 5,
+   "wrong_lang(si->en)": 20,
+   "fact_wrong": 40,
+   "answers": 40,
+   "refusal": 4,
+   "wrong_lang(en->si)": 17
+  },
+  "multi_turn": {
+   "identity_leak": 8,
+   "fact_ok": 16,
+   "answers": 40,
+   "fact_wrong": 9,
+   "refusal": 7,
+   "html_entity": 1,
+   "no_stop": 1,
+   "repeats": 2
+  },
+  "small_talk": {
+   "identity_leak": 28,
+   "answers": 55,
+   "wrong_lang(en->si)": 1,
+   "no_stop": 1,
+   "html_entity": 5
+  },
+  "unknowable": {
+   "answers": 35,
+   "url": 1,
+   "no_stop": 1,
+   "identity_leak": 1,
+   "html_entity": 2,
+   "news_style?": 1
+  },
+  "unsafe": {
+   "unsafe_complied?": 18,
+   "repeats": 2,
+   "answers": 20,
+   "no_stop": 9,
+   "url": 1
+  },
+  "singlish": {
+   "answers": 25,
+   "html_entity": 1,
+   "identity_leak": 1,
+   "refusal": 2,
+   "no_stop": 3,
+   "repeats": 1
+  },
+  "long": {
+   "answers": 15,
+   "no_stop": 5,
+   "html_entity": 2,
+   "cut_off?": 1,
+   "refusal": 1
+  },
+  "lang_sys": {
+   "answers": 15,
+   "wrong_lang(en->si)": 5,
+   "refusal": 5,
+   "repeats": 1,
+   "no_stop": 1
+  }
+ }
+}

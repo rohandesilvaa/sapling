@@ -1,0 +1,13 @@
+{
+  "vocab_size": 24000,
+  "english_chars_per_token": 4.237,
+  "english_chars_per_token_minimind": 2.984,
+  "sinhala_chars_per_token": 3.94,
+  "sinhala_chars_per_token_minimind": 0.392,
+  "roundtrip_failures_of_1000": 0,
+  "en_train_chars": 650000000,
+  "si_train_chars": 350000000,
+  "quick_test": false,
+  "en_source": "HuggingFaceFW/fineweb-edu sample-10BT",
+  "si_source": "HuggingFaceFW/fineweb-2 sin_Sinh"
+}

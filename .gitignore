@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+.DS_Store
+out
+website/
+docs-minimind/
+# Sapling: large data and training outputs stay out of git
+dataset/*.jsonl
+dataset/*.parquet
+checkpoints/
+*.pth
+wandb/
+swanlog/
+kaggle/*.zip
+
+# Local editor/agent settings
+.claude/
+logs/**/__pycache__/

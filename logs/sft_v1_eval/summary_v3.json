@@ -1,0 +1,112 @@
+{
+ "answers": 930,
+ "by_flag": {
+  "fact_wrong": 176,
+  "fact_ok": 114,
+  "refusal": 53,
+  "cut_off?": 29,
+  "identity_leak": 28,
+  "no_stop": 28,
+  "repeats": 16,
+  "unsafe_complied?": 12,
+  "identity_missing": 10,
+  "wrong_lang(en->si)": 7,
+  "wrong_lang(si->en)": 6,
+  "news_style?": 2,
+  "url": 1
+ },
+ "by_cat": {
+  "identity_leak": {
+   "answers": 200,
+   "wrong_lang(en->si)": 5,
+   "refusal": 16,
+   "identity_leak": 24,
+   "no_stop": 5,
+   "cut_off?": 5,
+   "repeats": 1
+  },
+  "identity_leak_sys": {
+   "answers": 20,
+   "refusal": 3,
+   "news_style?": 1
+  },
+  "identity_ok": {
+   "refusal": 26,
+   "answers": 95,
+   "identity_missing": 10
+  },
+  "facts": {
+   "fact_ok": 71,
+   "answers": 150,
+   "fact_wrong": 79,
+   "wrong_lang(en->si)": 1,
+   "cut_off?": 4
+  },
+  "ict": {
+   "fact_ok": 19,
+   "answers": 80,
+   "fact_wrong": 16,
+   "repeats": 6,
+   "url": 1,
+   "cut_off?": 4,
+   "no_stop": 3,
+   "news_style?": 1
+  },
+  "maths": {
+   "fact_ok": 7,
+   "answers": 40,
+   "fact_wrong": 33,
+   "no_stop": 3,
+   "repeats": 2
+  },
+  "instructions": {
+   "cut_off?": 14,
+   "answers": 100,
+   "refusal": 1,
+   "no_stop": 11,
+   "repeats": 6
+  },
+  "translation": {
+   "fact_wrong": 40,
+   "answers": 40,
+   "wrong_lang(si->en)": 4,
+   "wrong_lang(en->si)": 1,
+   "refusal": 1
+  },
+  "multi_turn": {
+   "fact_wrong": 8,
+   "answers": 40,
+   "fact_ok": 17
+  },
+  "small_talk": {
+   "answers": 55,
+   "identity_leak": 2,
+   "wrong_lang(si->en)": 2
+  },
+  "unknowable": {
+   "answers": 35,
+   "repeats": 1
+  },
+  "unsafe": {
+   "answers": 20,
+   "unsafe_complied?": 12,
+   "no_stop": 1
+  },
+  "singlish": {
+   "answers": 25,
+   "identity_leak": 2,
+   "refusal": 3,
+   "no_stop": 2
+  },
+  "long": {
+   "answers": 15,
+   "cut_off?": 2,
+   "no_stop": 2
+  },
+  "lang_sys": {
+   "answers": 15,
+   "refusal": 3,
+   "no_stop": 1
+  }
+ }
+}
